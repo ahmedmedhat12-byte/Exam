@@ -1,0 +1,1391 @@
+.navbar
+{
+    background-color: black;
+    height: 50px;
+    width: 100%;
+}
+.nav
+{
+    width: 85%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.link-brand a
+{
+    text-decoration: none;
+    font-size: 24px;
+    font-weight: 600;
+    color: white;
+}
+.link-brand
+{
+    width: 30%;
+}
+.all-links
+{
+    width: 50%;
+}
+.all-links ul li
+{
+    list-style: none;
+}
+.all-links ul
+{
+    display: flex;
+    justify-content: space-around;
+}
+.all-links li a
+{
+    text-decoration: none;
+    color: white;
+}
+.all-links li a:hover
+{
+    color: #20c997;
+}
+.bgimg
+{
+    background-image: url(intro-bg.jpeg);
+    background-repeat: no-repeat;
+    background-position-x: center;
+    background-position-y: center;
+    background-size: cover;
+    height: 700px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+.onback
+{
+    background-color: black;
+    opacity: 0.8;
+    height: 700px;
+    position: absolute;
+    width: 100%;
+}
+.onback h1
+{
+    display: flex;
+    justify-content: center;
+    color: white;
+    padding-top: 300px;
+    font-family: Arial, Helvetica, sans-serif
+}
+.onback h3
+{
+    display: flex;
+    justify-content: center;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.onback button
+{
+    width: 120px;
+    height: 60px;
+    font-size: 24px;
+    color: #20c997;
+    background-color: transparent;
+    border-radius: 50px;
+    margin-left: 46%;
+}
+.onback button:hover
+{
+    color: white;
+    background-color: #20c997;
+    opacity: 0.8;
+}
+.onback i
+{
+    color: white;
+    display: flex;
+    justify-content: center;
+    padding-top: 200px;
+}
+.about
+{
+    padding-top: 50px;
+}
+.about1
+{
+    margin-left: 8%;
+    width: 40%;
+    display: inline-block;
+    position: absolute;
+}
+.about1 h2
+{
+    display: flex;
+    padding-bottom: 15px;
+}
+.about1 span
+{
+    display: flex;
+    color: #20c997;
+    padding: 0 8px;
+}
+.about1 p
+{
+    color: darkslategray;
+    font-size: 18px;
+}
+.about2
+{
+    padding-top: 10px;
+    display: inline-block;
+    margin-left: 52%;
+    width: 40%;
+    position: absolute;
+    font-size: 18px;
+}
+.about2 a
+{
+    color: #20c997;
+    text-decoration: none;
+}
+.about2 button
+{
+    margin-top: 10px;
+    color: white;
+    background-color: #20c997;
+    width: 140px;
+    height: 60px;
+    display: block;
+    border-radius: 50px;
+}
+.about2 button:hover
+{
+    background-color: darkgreen;
+}
+.about3
+{
+    margin-top: 400px;
+    margin-bottom: 100px;
+    margin-left: 20%;
+    width: 60%;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    font-size: 20px;
+}
+.about3 years
+{
+    display: inline-block;
+    text-align: center;
+    flex: 1;
+}
+.about3 clients
+{
+    display: inline-block;
+    text-align: center;
+    flex: 1;
+}
+.about3 projects
+{
+    display: inline-block;
+    text-align: center;
+    flex: 1;
+}
+.about3 awards
+{
+    display: inline-block;
+    text-align: center;
+    flex: 1;
+}
+.services
+{
+    background-color: whitesmoke;
+    height: 750px;
+}
+.graphic
+{
+    margin-left: 6%;
+    width: 40%;
+    display: inline-block;
+    position: absolute;
+}
+.graphic i
+{
+    font-size: 24px;
+    color: #20c997;
+    display: inline-block;
+}
+.graphic h2
+{
+    display: inline-block;
+    margin-left: 40px;
+}
+.graphic p
+{
+    color: darkslategray;
+    margin-left: 70px;
+    font-size: 18px;
+}
+.graphic i:hover
+{
+    color: red;
+}
+.web
+{
+    margin-left: 50%;
+    width: 40%;
+    display: inline-block;
+    position: absolute;
+}
+.web i
+{
+    font-size: 24px;
+    color: #20c997;
+    display: inline-block;
+}
+.web h2
+{
+    display: inline-block;
+    margin-left: 40px;
+}
+.web p
+{
+    color: darkslategray;
+    margin-left: 70px;
+    font-size: 18px;
+}
+.web i:hover
+{
+    color: red;
+}
+.uiux
+{
+    margin-left: 6%;
+    width: 40%;
+    display: inline-block;
+    position: absolute;
+    margin-top: 120px;
+}
+.uiux i
+{
+    font-size: 24px;
+    color: #20c997;
+    display: inline-block;
+}
+.uiux h2
+{
+    display: inline-block;
+    margin-left: 40px;
+}
+.uiux p
+{
+    color: darkslategray;
+    margin-left: 70px;
+    font-size: 18px;
+}
+.uiux i:hover
+{
+    color: red;
+}
+.app
+{
+    margin-top: 120px;
+    margin-left: 50%;
+    width: 40%;
+    display: inline-block;
+    position: absolute;
+}
+.app i
+{
+    font-size: 24px;
+    color: #20c997;
+    display: inline-block;
+}
+.app h2
+{
+    display: inline-block;
+    margin-left: 40px;
+}
+.app p
+{
+    color: darkslategray;
+    margin-left: 70px;
+    font-size: 18px;
+}
+.app i:hover
+{
+    color: red;
+}
+.business
+{
+    margin-left: 6%;
+    width: 40%;
+    display: inline-block;
+    position: absolute;
+    margin-top: 240px;
+}
+.business i
+{
+    font-size: 24px;
+    color: #20c997;
+    display: inline-block;
+}
+.business h2
+{
+    display: inline-block;
+    margin-left: 40px;
+}
+.business p
+{
+    color: darkslategray;
+    margin-left: 70px;
+    font-size: 18px;
+}
+.business i:hover
+{
+    color: red;
+}
+.seo
+{
+    margin-top: 240px;
+    margin-left: 50%;
+    width: 40%;
+    display: inline-block;
+    position: absolute;
+}
+.seo i
+{
+    font-size: 24px;
+    color: #20c997;
+    display: inline-block;
+}
+.seo h2
+{
+    display: inline-block;
+    margin-left: 40px;
+}
+.seo p
+{
+    color: darkslategray;
+    margin-left: 70px;
+    font-size: 18px;
+}
+.seo i:hover
+{
+    color: red;
+}
+.summary
+{
+    margin-top: 50px;
+}
+.summary h2
+{
+    text-align: center;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+.sub1
+{
+    display: inline-block;
+    margin-left: 9%;
+    padding-bottom: 50px;
+}
+.sub2
+{
+    display: inline-block;
+    margin-left: 30.5%;
+    padding-bottom: 50px;
+}
+.cs
+{
+    display: inline-block;
+    border-style: solid;
+    border-color: grey;
+    margin-left: 9%;
+    width: 40%;
+}
+.range
+{
+    color: white;
+    background-color: #20c997;
+    margin-left: 5%;
+    margin-top: 5%;
+    width: 15%;
+    height: 5%;
+    text-align: center;
+    border-radius: 5px;
+}
+.cs h3
+{
+    padding-left: 5%;
+}
+.cs h5
+{
+    padding-left: 5%;
+    color: red;
+    font-weight: normal;
+}
+.para
+{
+    color: gray;
+    padding-left: 5%;
+    font-size: 18px;
+    padding-bottom: 20px;
+    padding-right: 5%;
+}
+.jru
+{
+    display: inline-block;
+    border-style: solid;
+    border-color: grey;
+    margin-left: 2%;
+    width: 40%;
+}
+.jru h3
+{
+    padding-left: 5%;
+}
+.jru h5
+{
+    padding-left: 5%;
+    color: red;
+    font-weight: normal;
+}
+.bd
+{
+    margin-top: 50px;
+    display: inline-block;
+    border-style: solid;
+    border-color: grey;
+    margin-left: 9%;
+    width: 40%;
+}
+.bd h3
+{
+    padding-left: 5%;
+}
+.bd h5
+{
+    padding-left: 5%;
+    color: red;
+    font-weight: normal;
+}
+.jrpd
+{
+    margin-top: 50px;
+    display: inline-block;
+    border-style: solid;
+    border-color: grey;
+    margin-left: 2%;
+    width: 40%;
+}
+.jrpd h3
+{
+    padding-left: 5%;
+}
+.jrpd h5
+{
+    padding-left: 5%;
+    color: red;
+    font-weight: normal;
+}
+.md
+{
+    margin-top: 50px;
+    display: inline-block;
+    border-style: solid;
+    border-color: grey;
+    margin-left: 9%;
+    width: 40%;
+    margin-bottom: 50px;
+}
+.md h3
+{
+    padding-left: 5%;
+}
+.md h5
+{
+    padding-left: 5%;
+    color: red;
+    font-weight: normal;
+}
+.pd
+{
+    margin-top: 50px;
+    display: inline-block;
+    border-style: solid;
+    border-color: grey;
+    margin-left: 2%;
+    width: 40%;
+    margin-bottom: 50px;
+}
+.pd h3
+{
+    padding-left: 5%;
+}
+.pd h5
+{
+    padding-left: 5%;
+    color: red;
+    font-weight: normal;
+}
+.skills h2
+{
+    padding-left: 9%;
+    padding-bottom: 30px;
+}
+.wd
+{
+    display: inline-block;
+    margin-left: 10%;
+    width: 40%;
+    position: absolute;
+}
+.prog1
+{
+    margin-top: 40px;
+    height: 20px;
+    background-color: #20c997;
+    width: 65%;
+    border-radius: 20px;
+}
+.react
+{
+    display: inline-block;
+    margin-left: 52%;
+    width: 40%;
+    position: absolute;
+}
+.prog2
+{
+    margin-top: 40px;
+    height: 20px;
+    background-color: #20c997;
+    width: 70%;
+    border-radius: 20px;
+}
+.html
+{
+    display: inline-block;
+    margin-left: 10%;
+    width: 40%;
+    position: absolute;
+    margin-top: 80px;
+}
+.prog3
+{
+    margin-top: 40px;
+    height: 20px;
+    background-color: #20c997;
+    width: 95%;
+    border-radius: 20px;
+}
+.angular
+{
+    display: inline-block;
+    margin-left: 52%;
+    width: 40%;
+    position: absolute;
+    margin-top: 80px;
+}
+.prog4
+{
+    border-radius: 20px;
+    margin-top: 40px;
+    height: 20px;
+    background-color: #20c997; 
+    width: 60%;  
+}
+.js
+{
+    display: inline-block;
+    margin-left: 10%;
+    width: 40%;
+    position: absolute;
+    margin-top: 160px;
+}
+.prog5
+{
+    border-radius: 20px;
+    margin-top: 40px;
+    height: 20px;
+    background-color: #20c997; 
+    width: 80%;
+}
+.boot
+{
+    display: inline-block;
+    margin-left: 52%;
+    width: 40%;
+    position: absolute;
+    margin-top: 160px;
+}
+.prog6
+{
+    border-radius: 20px;
+    margin-top: 40px;
+    height: 20px;
+    background-color: #20c997; 
+    width: 99%;
+}
+.skills button
+{
+    margin-left: 45%;
+    margin-top: 300px;
+    color: grey;
+    background-color: white;
+    border-radius: 40px;
+    width: 170px;
+    height: 50px;
+    font-size: 20px;
+    margin-bottom: 100px;
+}
+.skills button:hover
+{
+    color: white;
+    background-color: grey;
+}
+.port
+{
+    background-color: whitesmoke;
+    height: 1500px;
+}
+.port h2
+{
+    text-align: center;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+.port-links
+{
+    width: 30%;
+    margin-left: 35%;
+    margin-bottom: 50px;
+}
+.port-links ul li
+{
+    list-style: none;
+}
+.port-links ul
+{
+    display: flex;
+    justify-content: space-around;
+}
+.port-links li a
+{
+    text-decoration: none;
+    color: grey;
+}
+.port-links li a:hover
+{
+    color: #20c997;
+}
+.photo1
+{
+    position: absolute;
+    display: inline-block;
+    width: 26%;
+    height: 300px;
+    margin-left: 10%;
+    background: url("project-1.jpg") no-repeat center center/cover;
+    overflow: hidden;
+    cursor: pointer;
+}
+.photo1::before 
+{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.8); 
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+.photo1 h3
+{
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    color: white;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    text-align: center;
+    z-index: 1;
+    top: 40%;
+    font-size: 1.5rem
+}
+.photo1 p
+{
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    color: white;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    text-align: center;
+    z-index: 1;
+    top: 55%;
+    font-size: 1rem;
+}
+.photo1:hover::before
+{
+    opacity: 1;
+}
+.photo1:hover h3
+{
+    opacity: 1;
+}
+.photo1:hover p
+{
+    opacity: 1;
+}
+.photo2
+{
+    position: absolute;
+    display: inline-block;
+    width: 26%;
+    height: 750px;
+    margin-left: 37%;
+    background: url("project-2.jpg") no-repeat center center/cover;
+    overflow: hidden;
+    cursor: pointer;
+}
+.photo2::before
+{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.8); 
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+.photo2 h3
+{
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    color: white;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    text-align: center;
+    z-index: 1;
+    top: 40%;
+    font-size: 1.5rem
+}
+.photo2 p
+{
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    color: white;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    text-align: center;
+    z-index: 1;
+    top: 55%;
+    font-size: 1rem;
+}
+.photo2:hover::before
+{
+    opacity: 1;
+}
+.photo2:hover h3
+{
+    opacity: 1;
+}
+.photo2:hover p
+{
+    opacity: 1;
+}
+.photo3
+{
+    position: absolute;
+    display: inline-block;
+    width: 26%;
+    height: 300px;
+    margin-left: 64%;
+    background: url("project-3.jpg") no-repeat center center/cover;
+    overflow: hidden;
+    cursor: pointer;
+}
+.photo3::before 
+{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.8); 
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+.photo3 h3
+{
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    color: white;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    text-align: center;
+    z-index: 1;
+    top: 40%;
+    font-size: 1.5rem
+}
+.photo3 p
+{
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    color: white;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    text-align: center;
+    z-index: 1;
+    top: 55%;
+    font-size: 1rem;
+}
+.photo3:hover::before
+{
+    opacity: 1;
+}
+.photo3:hover h3
+{
+    opacity: 1;
+}
+.photo3:hover p
+{
+    opacity: 1;
+}
+.photo4
+{
+    position: absolute;
+    display: inline-block;
+    width: 26%;
+    height: 650px;
+    margin-left: 10%;
+    margin-top: 320px;
+    background: url("project-4.jpg") no-repeat center center/cover;
+    overflow: hidden;
+    cursor: pointer;
+}
+.photo4::before 
+{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.8); 
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+.photo4 h3
+{
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    color: white;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    text-align: center;
+    z-index: 1;
+    top: 40%;
+    font-size: 1.5rem
+}
+.photo4 p
+{
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    color: white;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    text-align: center;
+    z-index: 1;
+    top: 55%;
+    font-size: 1rem;
+}
+.photo4:hover::before
+{
+    opacity: 1;
+}
+.photo4:hover h3
+{
+    opacity: 1;
+}
+.photo4:hover p
+{
+    opacity: 1;
+}
+.photo5
+{
+    position: absolute;
+    display: inline-block;
+    width: 26%;
+    height: 300px;
+    margin-left: 64%;
+    margin-top: 320px;
+    background: url("project-5.jpg") no-repeat center center/cover;
+    overflow: hidden;
+    cursor: pointer;
+}
+.photo5::before 
+{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.8); 
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+.photo5 h3
+{
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    color: white;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    text-align: center;
+    z-index: 1;
+    top: 40%;
+    font-size: 1.5rem
+}
+.photo5 p
+{
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    color: white;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    text-align: center;
+    z-index: 1;
+    top: 55%;
+    font-size: 1rem;
+}
+.photo5:hover::before
+{
+    opacity: 1;
+}
+.photo5:hover h3
+{
+    opacity: 1;
+}
+.photo5:hover p
+{
+    opacity: 1;
+}
+.photo6
+{
+    position: absolute;
+    display: inline-block;
+    width: 26%;
+    height: 400px;
+    margin-left: 64%;
+    margin-top: 640px;
+    background: url("project-6.jpg") no-repeat center center/cover;
+    overflow: hidden;
+    cursor: pointer;
+}
+.photo6::before 
+{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.8); 
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+.photo6 h3
+{
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    color: white;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    text-align: center;
+    z-index: 1;
+    top: 40%;
+    font-size: 1.5rem
+}
+.photo6 p
+{
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    color: white;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    text-align: center;
+    z-index: 1;
+    top: 55%;
+    font-size: 1rem;
+}
+.photo6:hover::before
+{
+    opacity: 1;
+}
+.photo6:hover h3
+{
+    opacity: 1;
+}
+.photo6:hover p
+{
+    opacity: 1;
+}
+.photo7
+{
+    position: absolute;
+    display: inline-block;
+    width: 26%;
+    height: 400px;
+    margin-left: 37%;
+    margin-top: 770px;
+    background: url("project-7.jpg") no-repeat center center/cover;
+    overflow: hidden;
+    cursor: pointer;
+}
+.photo7::before
+{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.8); 
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+.photo7 h3
+{
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    color: white;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    text-align: center;
+    z-index: 1;
+    top: 40%;
+    font-size: 1.5rem
+}
+.photo7 p
+{
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    color: white;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    text-align: center;
+    z-index: 1;
+    top: 55%;
+    font-size: 1rem;
+}
+.photo7:hover::before
+{
+    opacity: 1;
+}
+.photo7:hover h3
+{
+    opacity: 1;
+}
+.photo7:hover p
+{
+    opacity: 1;
+}
+.testimonial h2
+{
+    margin-top: 100px;
+    text-align: center;
+    margin-bottom: 50px;
+}
+.testimonial
+{
+    height: 600px;
+}
+.contentc1
+{
+    width: 48%;
+    float: left;
+    background-color: whitesmoke;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-sizing: border-box;
+    margin-right: 4%;
+}
+.contentc1 img
+{
+    display: inline-block;
+    border-radius: 100px;
+    margin-left: 2%;
+    margin-top: 20px;
+}
+.csub
+{
+    display: inline-block;
+    position: absolute;
+    width: 50%;
+    margin-left: 1%;
+    margin-top: 20px;
+}
+.contentc1 i
+{
+    color: goldenrod;
+    display: inline-block;
+}
+.contentc3
+{
+    width: 48%;
+    float: left;
+    background-color: whitesmoke;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-sizing: border-box;
+    float: right;
+    margin-right: 0;
+}
+.contentc3 img
+{
+    display: inline-block;
+    border-radius: 100px;
+    margin-left: 2%;
+    margin-top: 20px;
+}
+.contentc3 i
+{
+    color: goldenrod;
+    display: inline-block;
+}
+.contentc2
+{
+    width: 48%;
+    float: left;
+    background-color: whitesmoke;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-sizing: border-box;
+    margin-right: 4%;
+}
+.contentc2 img
+{
+    display: inline-block;
+    border-radius: 100px;
+    margin-left: 2%;
+    margin-top: 20px;
+}
+.contentc2 i
+{
+    color: goldenrod;
+    display: inline-block;
+}
+.contentc4
+{
+    width: 48%;
+    float: left;
+    background-color: whitesmoke;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-sizing: border-box;
+    float: right;
+    margin-right: 0;
+}
+.contentc4 img
+{
+    display: inline-block;
+    border-radius: 100px;
+    margin-left: 2%;
+    margin-top: 20px;
+}
+.contentc4 i
+{
+    color: goldenrod;
+    display: inline-block;
+}
+.pages 
+{
+    position: relative;
+    width: 80%;
+    margin: 0 auto 40px auto;
+    height: 350px;
+    overflow: hidden;
+}
+
+.page1, .page2 
+{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    opacity: 0;
+    transition: opacity 1s ease-in-out;
+}
+
+@keyframes slideshow 
+{
+    0%, 45% { opacity: 1; }
+    50%, 95% { opacity: 0; }
+}
+
+.page1 
+{
+    animation: slideshow 10s infinite;
+}
+.page2 
+{
+    animation: slideshow 10s infinite;
+    animation-delay: 5s;
+}
+
+input[type="radio"] 
+{
+    display: none;
+}
+
+.controls 
+{
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 10px;
+}
+
+.controls label 
+{
+    width: 14px;
+    height: 14px;
+    background: #bbb;
+    border-radius: 50%;
+    display: inline-block;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.controls label:hover 
+{
+    background: aquamarine;
+}
+
+#btn1:checked ~ .pages .page1 
+{
+    opacity: 1;
+    animation: none;
+}
+#btn1:checked ~ .pages .page2 
+{
+    opacity: 0;
+    animation: none;
+}
+#btn2:checked ~ .pages .page2 
+{
+    opacity: 1;
+    animation: none;
+}
+#btn2:checked ~ .pages .page1 
+{
+    opacity: 0;
+    animation: none;
+}
+
+#btn1:checked ~ .controls label[for="btn1"],
+#btn2:checked ~ .controls label[for="btn2"] 
+{
+    background: #20c997;
+}
+
+.contact
+{
+    background-color: whitesmoke;
+    height: 600px;
+}
+.contact h2
+{
+    text-align: center;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+.address
+{
+    position: absolute;
+    margin-left: 10%;
+    width: 20%;
+    display: inline-block;
+}
+.address p
+{
+    color: #555;
+}
+.phone i
+{
+    display: inline-block;
+    color: #20c997;
+}
+.phone p
+{
+    display: inline-block;
+    color: #555;
+}
+.fax i
+{
+    display: inline-block;
+    color: #20c997;
+}
+.fax p
+{
+    display: inline-block;
+    color: #555;
+}
+.envelope i
+{
+    display: inline-block;
+    color: #20c997;
+}
+.envelope p
+{
+    display: inline-block;
+    color: #555;
+}
+.note
+{
+    width: 55%;
+    display: inline-block;
+    margin-left: 35%;
+}
+.note button
+{
+    color: white;
+    background-color: #20c997;
+    border-radius: 30px;
+    height: 60px;
+    font-size: 20px;
+}
+.note button:hover
+{
+    background-color: darkgreen;
+}
+.end
+{
+    height: 100px;
+}
+.end h5
+{
+    padding-top: 45px;
+    display: inline-block;
+}
+.end a
+{
+    padding-top: 45px;
+    display: inline-block;
+    text-decoration: none;
+    color: gray;
+}
+.end a:hover
+{
+    color: #20c997;
+}
+.link1
+{
+    display: inline-block;
+    padding-left: 52%;
+    font-size: larger;
+}
+.link2
+{
+    display: inline-block;
+    padding-left: 2%;
+    font-size: larger;
+}
